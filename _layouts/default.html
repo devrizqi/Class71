@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}" />
+  <meta name="theme-color" content="#171204" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v={{ site.time | date: '%s' }}" />
+</head>
+<body>
+  <!-- ================= WELCOME PRELOADER ================= -->
+  <div id="intro-preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-glow preloader-glow-1"></div>
+    <div class="preloader-glow preloader-glow-2"></div>
+    <div class="preloader-center">
+      <div class="preloader-logos">
+        <img src="assets/images/logo-smpn16.png" alt="Logo SMPN 16 Depok" width="44" height="44" />
+        <span class="preloader-x">×</span>
+        <img id="preloader-logo-71" src="assets/images/logo-71.jpg" onerror="this.onerror=null;this.src='assets/images/logo-71.svg';" alt="Logo Kelas 7.1" width="44" height="44" />
+      </div>
+      <div class="preloader-badge">UPTD SMP NEGERI 16 DEPOK</div>
+      <h2 class="preloader-title">Portofolio Kelas 7.1</h2>
+      <p class="preloader-sub">Wali Kelas: Bu Adel · @namlasseven.one</p>
+      <div class="preloader-bar"><span id="preloader-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- ================= MINECRAFT YELLOW SKY CANVAS ================= -->
+  <canvas id="sky-canvas" class="sky" aria-hidden="true"></canvas>
+
+  {% include navbar.html %}
+
+  {{ content }}
+
+  {% include footer.html %}
+
+  <!-- ================= LIGHTBOX MODAL DOKUMENTASI ================= -->
+  <div id="doc-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
+    <div class="modal-backdrop" id="doc-modal-backdrop"></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="doc-modal-close" aria-label="Tutup">✕</button>
+      <img id="doc-modal-img" src="" alt="Dokumentasi Kelas 7.1" class="modal-img" />
+      <div class="modal-caption">
+        <span class="tag" id="doc-modal-tag">Dokumentasi</span>
+        <h3 id="doc-modal-title" style="margin:4px 0 4px;"></h3>
+        <p id="doc-modal-desc" class="muted" style="margin:0;font-size:0.9rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js?v={{ site.time | date: '%s' }}"></script>
+  <script src="js/app.js?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#1b1506"/>
+  <rect x="24" y="24" width="752" height="402" rx="16" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="10 8" opacity="0.5"/>
+  <rect x="355" y="135" width="90" height="70" rx="10" fill="#2b2109" stroke="#facc15" stroke-width="3"/>
+  <circle cx="385" cy="162" r="9" fill="#facc15"/>
+  <polygon points="365,195 395,168 415,185 430,174 438,195" fill="#eab308"/>
+  <text x="400" y="245" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="22" fill="#fef08a">Dokumentasi Kegiatan &amp; Lomba 7.1</text>
+  <text x="400" y="278" text-anchor="middle" font-family="monospace" font-size="14" fill="#d6c58b">Ganti file: assets/images/docs/kegiatan-71.jpg</text>
+</svg>

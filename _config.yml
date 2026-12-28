@@ -1,0 +1,12 @@
+# ============================================================================
+# KONFIGURASI JEKYLL — PORTOFOLIO KELAS 7.1 (SMPN 16 DEPOK)
+# ============================================================================
+title: "Kelas 7.1 — UPTD SMPN 16 Depok"
+description: "Portofolio resmi Kelas 7.1 UPTD SMP Negeri 16 Depok — Perjalanan kelas, dokumentasi kegiatan, struktur organisasi (Wali Kelas Bu Adel), pencapaian lomba, dan TikTok @namlasseven.one."
+lang: id
+
+baseurl: ""
+
+markdown: kramdown
+exclude:
+  - README.md
